@@ -742,6 +742,9 @@
   "1.18.5": {
     "en": "Unit/decimals settings added to sensor device.",
     "de": "Einheit/Dezimalstellen-Einstellungen zum Sensor-Gerät hinzugefügt."
+  },
+  "1.18.6": {
+    "en": "Fix 'Add device sensors' settings.",
+    "de": "Fehler bei den 'Geräte-Sensoren hinzufügen'-Einstellungen behoben."
   }
-
 }

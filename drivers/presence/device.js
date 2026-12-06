@@ -14,6 +14,8 @@ class PresenceDevice extends BaseDevice {
     }
 
     async onSettings(settings){
+        super.onSettings(settings);
+
         try {
             let alarm = (this.getCapabilityValue("presence_state") == "home");
             if (settings.newSettings.invert_alarm){

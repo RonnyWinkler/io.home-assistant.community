@@ -223,6 +223,8 @@ class CameraDevice extends BaseDevice {
 
     // Settings ================================================================================================
     async onSettings(settings){
+        super.onSettings(settings);
+
         try {
             if (settings.changedKeys.find((e) => {return e == 'camera_quickaction_disabled'})){
                 if (settings.newSettings.camera_quickaction_disabled){

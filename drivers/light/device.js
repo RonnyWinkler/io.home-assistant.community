@@ -373,6 +373,8 @@ class LightDevice extends BaseDevice {
 
     // Settings ================================================================================================
     async onSettings(settings){
+        super.onSettings(settings);
+
         try {
             this._settings = settings.newSettings;
             await this.connectPowerEntity();
